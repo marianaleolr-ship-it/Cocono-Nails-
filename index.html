@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coconos Nails</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+:root{--bg:#F5EBDD;--brown-light:#8B6B4F;--brown-dark:#4E342E;}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Segoe UI,sans-serif}
+body{background:var(--bg);color:var(--brown-dark);line-height:1.6;animation:fadeIn 1s ease}
+@keyframes fadeIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+.container{width:90%;max-width:1200px;margin:auto}
+header{text-align:center;padding:80px 20px}
+h1{font-size:3rem} header p{color:var(--brown-light);margin-top:10px}
+.section-title{text-align:center;margin:40px 0 25px}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.card,.payments{background:#fff;padding:25px;border-radius:20px;box-shadow:0 8px 20px rgba(0,0,0,.08)}
+.card:hover,img:hover{transform:translateY(-5px)}
+.turnos{text-align:center;padding:60px 0}
+.whatsapp-btn{display:inline-flex;gap:10px;align-items:center;text-decoration:none;background:#25D366;color:#fff;padding:18px 30px;border-radius:50px;font-weight:bold}
+.social{display:flex;justify-content:center;gap:30px;margin-top:25px}
+.social a{font-size:2.5rem;color:var(--brown-dark)}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin:30px 0}
+.gallery img{width:100%;height:250px;object-fit:cover;border-radius:20px;box-shadow:0 8px 20px rgba(0,0,0,.1);transition:.3s}
+.payments{text-align:center;margin:40px 0}
+footer{background:var(--brown-dark);color:#fff;text-align:center;padding:25px;margin-top:40px}
+</style>
+</head>
+<body>
+<header>
+<div class="container">
+<h1>Bienvenido a Coconos Nails</h1>
+<p>Realzamos la belleza de tus uñas con servicios profesionales y diseños personalizados.</p>
+</div>
+</header>
+
+<section class="container">
+<h2 class="section-title">Servicios</h2>
+<div class="services">
+<div class="card"><h3>Semipermanente</h3><p>Esmaltado de uñas con esmalte semipermanente. Puede realizarse con diseños personalizados o esmalte liso para un acabado duradero y brillante.</p></div>
+<div class="card"><h3>Softgel</h3><p>Extensiones de uñas con tips Softgel. Puede realizarse con diseños personalizados o esmalte liso para lograr uñas más largas y elegantes.</p></div>
+<div class="card"><h3>Kapping</h3><p>Servicio ideal para reforzar uñas naturales débiles o quebradizas, aportando mayor resistencia y protección.</p></div>
+</div>
+</section>
+
+<section class="turnos container">
+<h2 class="section-title">Solicitar Turno</h2>
+<p>Reservá tu turno de manera rápida y sencilla.</p>
+<a class="whatsapp-btn" href="https://wa.me/543512112525" target="_blank"><i class="fab fa-whatsapp"></i> Reservar por WhatsApp</a>
+<div class="social">
+<a href="https://www.instagram.com/leitolulu?igsh=MnFmazl4cGR3azUz" target="_blank"><i class="fab fa-instagram"></i></a>
+<a href="https://www.facebook.com/share/1QL92cezPi/" target="_blank"><i class="fab fa-facebook"></i></a>
+</div>
+</section>
+
+<section class="container">
+<h2 class="section-title">Nuestros Trabajos</h2>
+<div class="gallery">
+<img src="https://picsum.photos/400?1"><img src="https://picsum.photos/400?2"><img src="https://picsum.photos/400?3">
+<img src="https://picsum.photos/400?4"><img src="https://picsum.photos/400?5"><img src="https://picsum.photos/400?6">
+</div>
+</section>
+
+<section class="container">
+<div class="payments">
+<h3>¡Aceptamos todos los medios de pago!</h3>
+<p>Efectivo, tarjetas y billeteras virtuales.</p>
+<p>Pago por transferencia con nuestro Alias: <strong>leitolulu.ppy</strong></p>
+</div>
+</section>
+
+<footer>Coconos Nails © 2025 - Todos los derechos reservados.</footer>
+</body>
+</html>
